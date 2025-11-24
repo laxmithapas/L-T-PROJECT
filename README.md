@@ -211,19 +211,9 @@ Results saved to: output/results.csv
 - Verify the CSV file format matches the expected structure
 - Ensure all required columns are present in the input file
 
-## Future Enhancements
-
-Potential improvements:
-- Support for additional currencies
-- Configurable tax slabs
-- Database integration
-- Web interface
-- Graphical reports
-- Email notifications
-
 ## Author
-
-Created as part of L&T Technical Training - Final Year Engineering Project
+Laxmi Thapa
+Created as part of L&T Technical Training
 
 
 

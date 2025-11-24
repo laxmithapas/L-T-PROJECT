@@ -225,11 +225,5 @@ Potential improvements:
 
 Created as part of L&T Technical Training - Final Year Engineering Project
 
-## License
 
-This project is for educational purposes.
-
----
-
-**Note**: This system is designed for educational demonstration of modular programming, file handling, and data validation concepts.
 

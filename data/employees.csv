@@ -1,0 +1,17 @@
+emp_id,name,email,department,salary,currency
+EMP001,John Smith,john.smith@company.com,Engineering,75000,USD
+EMP002,Priya Sharma,priya.sharma@company.com,Marketing,850000,INR
+EMP003,Michael Johnson,michael.j@company.com,Sales,55000,USD
+EMP004,Ananya Patel,ananya.patel@company.com,HR,600000,INR
+EMP005,David Brown,david.brown@company.com,Engineering,45000,GBP
+EMP006,Sneha Reddy,sneha.reddy@company.com,Finance,950000,INR
+EMP007,Robert Wilson,robert.w@company.com,Operations,50000,EUR
+EMP008,Kavya Nair,kavya.nair@company.com,Engineering,1200000,INR
+EMP009,James Taylor,james.taylor@company.com,Sales,65000,USD
+EMP010,Meera Krishnan,meera.k@company.com,Marketing,1100000,INR
+EMP011,Christopher Lee,chris.lee@company.com,IT,70000,USD
+EMP012,Divya Menon,divya.menon@company.com,HR,800000,INR
+EMP013,William Davis,william.d@company.com,Finance,48000,GBP
+EMP014,Aditi Verma,aditi.verma@company.com,Operations,1050000,INR
+EMP015,Richard Anderson,richard.a@company.com,Engineering,55000,EUR
+
